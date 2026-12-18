@@ -1,0 +1,124 @@
+{
+  "etapa": "3.7.1",
+  "origen": "INTERFAZ_TKINTER",
+  "fecha_utc": "2026-12-17T09:51:16.896134+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "modo_inferencia": "QWEN_LOCAL",
+  "solicitud_id": "40f8355d43f945b893520dc0715e1a35",
+  "thread_id": "40f8355d43f945b893520dc0715e1a35",
+  "memoria_persistida": true,
+  "elegible_alta": false,
+  "elegible_tecnica": false,
+  "requiere_decision_humana": false,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "CONSULTA_TECNICA_REFERENCIAS",
+  "motivos": [
+    "REFERENCIAS_PUBLICAS_DISPONIBLES_NO_RESUELVE_INCIDENTE"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [
+    "consultar_documentacion_mcp",
+    "consultar_repositorio_openvino"
+  ],
+  "error_operacion": null,
+  "categoria": "CONSULTA_TECNICA",
+  "estado_clasificacion": "VALIDA_REGLA_CONSULTA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 0.046,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "3b7580a2f64443598a7589166fafb2bf",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "43dab0ddb39341419bb212a442398b18",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "RECHAZADA_SIMULACION"
+    },
+    {
+      "thread_id": "bd91bf8278534c0abcc63d5302f2f8be",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "dfe3f5eb6fa848d5b8149a5380c949d7",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "bf5124a2868a4ba2896fce41d32da619",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    }
+  ],
+  "memorias_previas_recuperadas": 5,
+  "decision_humana": "NO_APLICA",
+  "aprobacion_simulada": false,
+  "tema_soporte": "red_y_openvino",
+  "estado_servicios_externos": "COMPLETADO",
+  "plan_servicios_externos": [
+    "consultar_documentacion_mcp",
+    "consultar_repositorio_openvino"
+  ],
+  "resultado_mcp": {
+    "estado": "MCP_CONSULTA_OK",
+    "conexion_mcp": true,
+    "version_protocolo": "2025-11-25",
+    "herramienta_remota": "microsoft_docs_search",
+    "referencias": [
+      "https://learn.microsoft.com/windows-server/administration/windows-commands/command-line-syntax-key",
+      "https://learn.microsoft.com/windows-server/administration/windows-commands/ipconfig",
+      "https://learn.microsoft.com/powershell/scripting/samples/performing-networking-tasks",
+      "https://learn.microsoft.com/troubleshoot/windows-server/networking/change-ip-address-network-adapter",
+      "https://learn.microsoft.com/troubleshoot/windows-client/networking/ping-exe-check-microsoft-broadband-network-adapter"
+    ]
+  },
+  "resultado_rest": {
+    "estado": "REST_CONSULTA_OK",
+    "conexion_rest": true,
+    "codigo_http": 200,
+    "metodo_http": "GET",
+    "metadatos": {
+      "full_name": "openvinotoolkit/openvino.genai",
+      "html_url": "https://github.com/openvinotoolkit/openvino.genai",
+      "default_branch": "master",
+      "private": false,
+      "archived": false,
+      "updated_at": "2026-12-17T05:21:22Z"
+    }
+  },
+  "auditoria_servicios": [
+    {
+      "herramienta": "consultar_documentacion_mcp",
+      "estado": "MCP_CONSULTA_OK",
+      "tipo_resultado": "OK",
+      "invocaciones": 1,
+      "reintentos": 0,
+      "duracion_s": 1.737
+    },
+    {
+      "herramienta": "consultar_repositorio_openvino",
+      "estado": "REST_CONSULTA_OK",
+      "tipo_resultado": "OK",
+      "invocaciones": 1,
+      "reintentos": 0,
+      "duracion_s": 0.458
+    }
+  ],
+  "traza_externa_verificada": true,
+  "checkpoint_id": "1f1f9ff6-894d-6984-8007-342bfe2941c4",
+  "checkpoints_guardados": 9,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "interrupcion": null,
+  "autorizacion_externa_ui": true
+}

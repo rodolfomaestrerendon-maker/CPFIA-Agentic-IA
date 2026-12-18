@@ -1,0 +1,33 @@
+{
+  "solicitud_id": "649da3e89ca343a5be9ba3fe3e10d446",
+  "fecha_utc": "2026-12-17T06:05:20.612566+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.2",
+  "elegible_tecnica": false,
+  "elegible_alta": false,
+  "id_dispositivo": "9999",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "RECHAZADA_NORMATIVA",
+  "motivos": [
+    "DISPOSITIVO_NO_REGISTRADO"
+  ],
+  "inventario": {
+    "id_dispositivo": "9999",
+    "registrado": false,
+    "vigente": false,
+    "max_perfiles": 0
+  },
+  "politicas": {
+    "version": "DEMO-U3-v1",
+    "longitud_id": 4,
+    "longitud_minima_clave": 8
+  },
+  "herramientas_llamadas": [
+    "consultar_inventario_iecg",
+    "consultar_politicas_iecg",
+    "evaluar_normativa_iecg"
+  ],
+  "error_operacion": null
+}

@@ -1,0 +1,14 @@
+{
+  "solicitud_id": "a148ad6927534170997831137e3e4e21",
+  "fecha_utc": "2026-12-17T05:32:00.779012+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "elegible_alta": false,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "PENDIENTE_INVENTARIO",
+  "motivos": [
+    "REQUIERE_INVENTARIO_NORMATIVA_Y_APROBACION"
+  ]
+}

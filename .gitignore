@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+
+# Credenciales y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Modelos locales
+models/
+modelos/
+
+# Bases de datos y registros
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+logs/
+data/private/

@@ -1,0 +1,74 @@
+{
+  "etapa": "3.7.1",
+  "origen": "INTERFAZ_TKINTER",
+  "fecha_utc": "2026-12-17T09:39:50.025370+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "modo_inferencia": "QWEN_LOCAL",
+  "solicitud_id": "bd91bf8278534c0abcc63d5302f2f8be",
+  "thread_id": "bd91bf8278534c0abcc63d5302f2f8be",
+  "memoria_persistida": true,
+  "elegible_alta": false,
+  "elegible_tecnica": true,
+  "requiere_decision_humana": true,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "PENDIENTE_APROBACION",
+  "motivos": [
+    "REQUIERE_APROBACION_HUMANA"
+  ],
+  "inventario": {
+    "id_dispositivo": "1045",
+    "registrado": true,
+    "vigente": true,
+    "max_perfiles": 3
+  },
+  "politicas": {
+    "version": "DEMO-U3-v1",
+    "longitud_id": 4,
+    "longitud_minima_clave": 8
+  },
+  "herramientas_llamadas": [
+    "consultar_inventario_iecg",
+    "consultar_politicas_iecg",
+    "evaluar_normativa_iecg"
+  ],
+  "error_operacion": null,
+  "categoria": "ALTA_Y_ACTIVACION",
+  "estado_clasificacion": "VALIDA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.362,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+  "memoria_largo_plazo_estado": "NO_APLICA",
+  "memorias_previas": [],
+  "memorias_previas_recuperadas": 0,
+  "decision_humana": "PENDIENTE",
+  "aprobacion_simulada": false,
+  "tema_soporte": null,
+  "estado_servicios_externos": "NO_APLICA",
+  "plan_servicios_externos": [],
+  "resultado_mcp": null,
+  "resultado_rest": null,
+  "auditoria_servicios": [],
+  "traza_externa_verificada": null,
+  "checkpoint_id": "1f1f9fdd-053a-65b1-8006-2851a79d894c",
+  "checkpoints_guardados": 8,
+  "grafo_finalizado": false,
+  "siguientes_nodos": [
+    "solicitar_aprobacion"
+  ],
+  "interrupcion": {
+    "tipo": "APROBACION_ADMINISTRATIVA_SIMULADA",
+    "thread_id": "bd91bf8278534c0abcc63d5302f2f8be",
+    "id_dispositivo": "1045",
+    "opciones": [
+      "APROBAR",
+      "RECHAZAR"
+    ],
+    "aviso": "Decisión de simulación administrativa. No activa ningún dispositivo real."
+  },
+  "autorizacion_externa_ui": false
+}

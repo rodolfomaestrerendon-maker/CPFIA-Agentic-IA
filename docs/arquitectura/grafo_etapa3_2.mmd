@@ -1,0 +1,33 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	validar_requisitos(validar_requisitos)
+	consultar_inventario(consultar_inventario)
+	consultar_politicas(consultar_politicas)
+	evaluar_normativa(evaluar_normativa)
+	bloquear_requisitos(bloquear_requisitos)
+	bloquear_error(bloquear_error)
+	rechazar_normativa(rechazar_normativa)
+	pendiente_aprobacion(pendiente_aprobacion)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> validar_requisitos;
+	consultar_inventario -. &nbsp;error&nbsp; .-> bloquear_error;
+	consultar_inventario -. &nbsp;ok&nbsp; .-> consultar_politicas;
+	consultar_politicas -. &nbsp;error&nbsp; .-> bloquear_error;
+	consultar_politicas -. &nbsp;ok&nbsp; .-> evaluar_normativa;
+	evaluar_normativa -. &nbsp;error&nbsp; .-> bloquear_error;
+	evaluar_normativa -. &nbsp;pendiente&nbsp; .-> pendiente_aprobacion;
+	evaluar_normativa -. &nbsp;rechazo&nbsp; .-> rechazar_normativa;
+	validar_requisitos -. &nbsp;bloquear&nbsp; .-> bloquear_requisitos;
+	validar_requisitos -. &nbsp;consultar&nbsp; .-> consultar_inventario;
+	bloquear_error --> __end__;
+	bloquear_requisitos --> __end__;
+	pendiente_aprobacion --> __end__;
+	rechazar_normativa --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

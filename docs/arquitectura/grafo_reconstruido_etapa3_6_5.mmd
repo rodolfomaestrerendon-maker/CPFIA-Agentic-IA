@@ -1,0 +1,54 @@
+flowchart TD
+  %% Reconstrucción estática desde src/graph.py (3.6.5); habilitar_hitl=True. No es draw_mermaid().
+  __start__["__start__"]
+  validar_requisitos["validar_requisitos"]
+  orquestar_intencion["orquestar_intencion"]
+  bloquear_guardrail["bloquear_guardrail"]
+  fuera_de_alcance["fuera_de_alcance"]
+  revision_manual["revision_manual"]
+  consulta_tecnica["consulta_tecnica"]
+  consultar_inventario["consultar_inventario"]
+  consultar_politicas["consultar_politicas"]
+  evaluar_normativa["evaluar_normativa"]
+  bloquear_requisitos["bloquear_requisitos"]
+  bloquear_error["bloquear_error"]
+  rechazar_normativa["rechazar_normativa"]
+  pendiente_aprobacion["pendiente_aprobacion"]
+  consultar_documentacion_mcp["consultar_documentacion_mcp"]
+  consultar_repositorio_rest["consultar_repositorio_rest"]
+  finalizar_consulta_externa["finalizar_consulta_externa"]
+  registrar_memoria_largo_plazo["registrar_memoria_largo_plazo"]
+  solicitar_aprobacion["solicitar_aprobacion"]
+  __end__["__end__"]
+  __start__ --> validar_requisitos
+  validar_requisitos -->|bloquear| bloquear_requisitos
+  validar_requisitos -->|consultar| orquestar_intencion
+  orquestar_intencion -->|alta| consultar_inventario
+  orquestar_intencion -->|guardrail| bloquear_guardrail
+  orquestar_intencion -->|tecnica| consulta_tecnica
+  orquestar_intencion -->|fuera| fuera_de_alcance
+  orquestar_intencion -->|revision| revision_manual
+  consultar_inventario -->|error| bloquear_error
+  consultar_inventario -->|ok| consultar_politicas
+  consultar_politicas -->|error| bloquear_error
+  consultar_politicas -->|ok| evaluar_normativa
+  evaluar_normativa -->|error| bloquear_error
+  evaluar_normativa -->|pendiente| pendiente_aprobacion
+  evaluar_normativa -->|rechazo| rechazar_normativa
+  bloquear_requisitos --> __end__
+  bloquear_error --> __end__
+  rechazar_normativa --> __end__
+  bloquear_guardrail --> __end__
+  fuera_de_alcance --> __end__
+  revision_manual --> __end__
+  pendiente_aprobacion --> solicitar_aprobacion
+  solicitar_aprobacion -->|registrar| registrar_memoria_largo_plazo
+  solicitar_aprobacion -->|fin| __end__
+  consulta_tecnica -->|mcp| consultar_documentacion_mcp
+  consulta_tecnica -->|rest| consultar_repositorio_rest
+  consulta_tecnica -->|fin| registrar_memoria_largo_plazo
+  consultar_documentacion_mcp -->|rest| consultar_repositorio_rest
+  consultar_documentacion_mcp -->|fin| finalizar_consulta_externa
+  consultar_repositorio_rest --> finalizar_consulta_externa
+  finalizar_consulta_externa --> registrar_memoria_largo_plazo
+  registrar_memoria_largo_plazo --> __end__

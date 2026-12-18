@@ -1,0 +1,8 @@
+{
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "longitud_clave": 12,
+  "comentario_sintetico": "¿Cómo consulto la configuración de red en Windows de mi dispositivo iECG?",
+  "tema_soporte": "red_windows"
+}

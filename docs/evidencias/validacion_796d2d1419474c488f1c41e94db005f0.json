@@ -1,0 +1,11 @@
+{
+  "solicitud_id": "796d2d1419474c488f1c41e94db005f0",
+  "fecha_utc": "2026-12-17T05:32:48.799383+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "elegible_alta": false,
+  "estado": "ENTRADA_INVALIDA",
+  "motivos": [
+    "greater_than_equal",
+    "string_too_short"
+  ]
+}

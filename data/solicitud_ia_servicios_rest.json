@@ -1,0 +1,8 @@
+{
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "longitud_clave": 12,
+  "comentario_sintetico": "¿Cómo consulto el repositorio OpenVINO GenAI para mi dispositivo iECG?",
+  "tema_soporte": "openvino_genai"
+}

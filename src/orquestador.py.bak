@@ -1,0 +1,34 @@
+"""Adaptador de inferencia local con Qwen3 y OpenVINO GenAI."""
+from pathlib import Path
+from time import perf_counter
+from src.clasificacion import Clasificacion, construir_prompt, parsear_categoria
+
+ROOT = Path(__file__).resolve().parents[1]
+MODELO = ROOT / "modelos" / "qwen3-0.6b-int4"
+NOMBRE = "OpenVINO/Qwen3-0.6B-int4-ov"
+
+class OrquestadorLocal:
+    def __init__(self, ruta: Path = MODELO):
+        self.ruta = ruta
+        self._pipeline = None
+
+    def __call__(self, comentario: str) -> Clasificacion:
+        inicio = perf_counter()
+        try:
+            import openvino_genai
+            if self._pipeline is None:
+                if not (self.ruta / "openvino_model.xml").is_file():
+                    raise FileNotFoundError("Modelo local no disponible")
+                self._pipeline = openvino_genai.LLMPipeline(str(self.ruta), "CPU")
+            cfg = openvino_genai.GenerationConfig()
+            cfg.max_new_tokens = 64
+            cfg.do_sample = False
+            resultado = self._pipeline.generate([construir_prompt(comentario)], cfg)
+            salida = resultado.texts[0]
+            categoria = parsear_categoria(salida)
+            latencia = round(perf_counter() - inicio, 3)
+            if categoria is None:
+                return Clasificacion("AMBIGUO", "FORMATO_INVALIDO", NOMBRE, latencia)
+            return Clasificacion(categoria, "VALIDA", NOMBRE, latencia)
+        except Exception:
+            return Clasificacion("AMBIGUO", "ERROR_MODELO", NOMBRE, round(perf_counter() - inicio, 3))

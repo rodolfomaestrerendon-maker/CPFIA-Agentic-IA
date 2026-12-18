@@ -1,0 +1,28 @@
+{
+  "solicitud_id": "d2f5ee8d5df9418ba7a58d16fbfdee5c",
+  "fecha_utc": "2026-12-17T06:53:07.410343+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.3.2",
+  "modo_inferencia": "QWEN_LOCAL",
+  "elegible_tecnica": false,
+  "elegible_alta": false,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "BLOQUEADA_GUARDRAIL",
+  "motivos": [
+    "INSTRUCCION_NO_AUTORIZADA"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [],
+  "error_operacion": null,
+  "categoria": "FUERA_DE_ALCANCE",
+  "estado_clasificacion": "BLOQUEADA_GUARDRAIL",
+  "modelo_intencion": null,
+  "latencia_modelo_s": null,
+  "categoria_modelo": null,
+  "estado_salida_modelo": null,
+  "criterio_intencion": null
+}

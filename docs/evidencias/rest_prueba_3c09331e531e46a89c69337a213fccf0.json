@@ -1,0 +1,26 @@
+{
+  "etapa": "3.6.3",
+  "modo": "PRUEBA_CLIENTE_REST_SIN_INFERENCIA",
+  "fecha_utc": "2026-12-17T08:32:41.843785+00:00",
+  "servidor": "https://api.github.com/repos/openvinotoolkit/openvino.genai",
+  "httpx": "0.29.0",
+  "estado": "REST_CONSULTA_OK",
+  "conexion_rest": true,
+  "codigo_http": 200,
+  "metodo_http": "GET",
+  "version_api_solicitada": "2026-03-10",
+  "herramienta_llamada": "consultar_repositorio_openvino",
+  "repositorio_autorizado": "openvino_genai",
+  "metadatos": {
+    "full_name": "openvinotoolkit/openvino.genai",
+    "html_url": "https://github.com/openvinotoolkit/openvino.genai",
+    "default_branch": "master",
+    "private": false,
+    "archived": false,
+    "updated_at": "2026-12-17T05:21:22Z"
+  },
+  "cuota_restante": 59,
+  "respuesta_cruda_persistida": false,
+  "resultado_verificado": true,
+  "duracion_s": 0.55
+}

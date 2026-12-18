@@ -1,0 +1,76 @@
+{
+  "etapa": "3.7.1",
+  "origen": "INTERFAZ_TKINTER",
+  "fecha_utc": "2026-12-17T09:48:33.864099+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "modo_inferencia": "QWEN_LOCAL",
+  "solicitud_id": "3b7580a2f64443598a7589166fafb2bf",
+  "thread_id": "3b7580a2f64443598a7589166fafb2bf",
+  "memoria_persistida": true,
+  "elegible_alta": false,
+  "elegible_tecnica": false,
+  "requiere_decision_humana": false,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "CONSULTA_TECNICA_PENDIENTE",
+  "motivos": [
+    "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [],
+  "error_operacion": null,
+  "categoria": "CONSULTA_TECNICA",
+  "estado_clasificacion": "VALIDA_REGLA_CONSULTA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 0.155,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "43dab0ddb39341419bb212a442398b18",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "RECHAZADA_SIMULACION"
+    },
+    {
+      "thread_id": "bd91bf8278534c0abcc63d5302f2f8be",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "dfe3f5eb6fa848d5b8149a5380c949d7",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "bf5124a2868a4ba2896fce41d32da619",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "0f9d7605ac88469ab4a095358ead6a37",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_REFERENCIAS"
+    }
+  ],
+  "memorias_previas_recuperadas": 5,
+  "decision_humana": "NO_APLICA",
+  "aprobacion_simulada": false,
+  "tema_soporte": "red_y_openvino",
+  "estado_servicios_externos": "NO_AUTORIZADO_O_TEMA_NO_CORROBORADO",
+  "plan_servicios_externos": [],
+  "resultado_mcp": null,
+  "resultado_rest": null,
+  "auditoria_servicios": [],
+  "traza_externa_verificada": null,
+  "checkpoint_id": "1f1f9ff0-6289-684b-8004-06d8d632bb6a",
+  "checkpoints_guardados": 6,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "interrupcion": null,
+  "autorizacion_externa_ui": false
+}

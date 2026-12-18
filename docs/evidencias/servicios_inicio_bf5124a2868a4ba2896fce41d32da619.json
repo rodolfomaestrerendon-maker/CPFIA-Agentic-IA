@@ -1,0 +1,74 @@
+{
+  "solicitud_id": "bf5124a2868a4ba2896fce41d32da619",
+  "fecha_utc": "2026-12-17T08:55:21.516679+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.6.4",
+  "modo_inferencia": "QWEN_LOCAL",
+  "elegible_tecnica": false,
+  "elegible_alta": false,
+  "thread_id": "bf5124a2868a4ba2896fce41d32da619",
+  "memoria_persistida": true,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "CONSULTA_TECNICA_PENDIENTE",
+  "motivos": [
+    "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [],
+  "error_operacion": null,
+  "categoria": "CONSULTA_TECNICA",
+  "estado_clasificacion": "VALIDA_REGLA_CONSULTA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.44,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "0f9d7605ac88469ab4a095358ead6a37",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_REFERENCIAS"
+    },
+    {
+      "thread_id": "7140d4784a1c4eae9bc8bf6931c0aadc",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "RECHAZADA_SIMULACION"
+    },
+    {
+      "thread_id": "fa5c885ce5c94f11af693c29577b1c35",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "ab06d24754b8484e87197e92ae7d9983",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    },
+    {
+      "thread_id": "cf8af46997a24659921a5c1548a37343",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    }
+  ],
+  "memorias_previas_recuperadas": 5,
+  "decision_humana": "NO_APLICA",
+  "aprobacion_simulada": false,
+  "tema_soporte": "red_y_openvino",
+  "estado_servicios_externos": "NO_AUTORIZADO_O_TEMA_NO_CORROBORADO",
+  "plan_servicios_externos": [],
+  "resultado_mcp": null,
+  "resultado_rest": null,
+  "checkpoint_id": "1f1f9f79-9568-6762-8004-aec4c620329d",
+  "checkpoints_guardados": 6,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "requiere_decision_humana": false,
+  "interrupcion": null,
+  "archivo_memoria": "data/memoria_agent.sqlite3",
+  "archivo_store": "data/store_operativo.sqlite3"
+}

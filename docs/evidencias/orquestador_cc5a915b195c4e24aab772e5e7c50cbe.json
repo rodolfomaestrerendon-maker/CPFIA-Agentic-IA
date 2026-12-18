@@ -1,0 +1,41 @@
+{
+  "solicitud_id": "cc5a915b195c4e24aab772e5e7c50cbe",
+  "fecha_utc": "2026-12-17T06:41:20.752876+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.3.2",
+  "modo_inferencia": "QWEN_LOCAL",
+  "elegible_tecnica": true,
+  "elegible_alta": false,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "PENDIENTE_APROBACION",
+  "motivos": [
+    "REQUIERE_APROBACION_HUMANA"
+  ],
+  "inventario": {
+    "id_dispositivo": "1045",
+    "registrado": true,
+    "vigente": true,
+    "max_perfiles": 3
+  },
+  "politicas": {
+    "version": "DEMO-U3-v1",
+    "longitud_id": 4,
+    "longitud_minima_clave": 8
+  },
+  "herramientas_llamadas": [
+    "consultar_inventario_iecg",
+    "consultar_politicas_iecg",
+    "evaluar_normativa_iecg"
+  ],
+  "error_operacion": null,
+  "categoria": "ALTA_Y_ACTIVACION",
+  "estado_clasificacion": "VALIDA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.368,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO"
+}

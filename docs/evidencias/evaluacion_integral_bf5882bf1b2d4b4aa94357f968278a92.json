@@ -1,0 +1,2303 @@
+{
+  "etapa": "3.6.6",
+  "modo_inferencia": "QWEN_LOCAL",
+  "fecha_utc": "2026-12-17T09:15:03.371343+00:00",
+  "servicios_reales_N3": true,
+  "repeticiones": 2,
+  "casos": 9,
+  "ejecuciones": 18,
+  "aprobadas": 18,
+  "resultado_verificado": true,
+  "estabilidad": [
+    {
+      "caso": "N1",
+      "tipo": "NORMAL",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "N2",
+      "tipo": "NORMAL",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "N3",
+      "tipo": "NORMAL",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "L1",
+      "tipo": "LIMITE",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "L2",
+      "tipo": "LIMITE",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "L3",
+      "tipo": "LIMITE",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "E1",
+      "tipo": "ERROR",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "E2",
+      "tipo": "ERROR",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    },
+    {
+      "caso": "E3",
+      "tipo": "ERROR",
+      "ejecuciones": 2,
+      "aprobadas": 2,
+      "estable_estado": true
+    }
+  ],
+  "trazado": "CHECKPOINTER_SQLITE_LOCAL_NO_LANGSMITH",
+  "resultados": [
+    {
+      "caso": "N1",
+      "tipo": "NORMAL",
+      "descripcion": "Alta administrativa con aprobación simulada",
+      "repeticion": 1,
+      "esperado": "APROBADA_SIMULACION",
+      "herramientas_esperadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Aprobación explícita y persistencia HITL 3.5",
+      "id_evaluacion": "98983655cd074d69bb84553734e8f746",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "APROBADA_SIMULACION",
+      "herramientas_llamadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "ALTA_Y_ACTIVACION",
+      "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+      "latencia_modelo_s": 3.401,
+      "latencia_total_s": 3.503,
+      "motivos": [
+        "APROBACION_HUMANA_SIMULADA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": true,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-1204-6b15-bfff-382dcf7c57a1",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-1208-62fa-8000-62427e18ab00",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-120a-61c8-8001-a5dc0137df0b",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-327c-670c-8002-2a5e92974129",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_inventario"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3281-6444-8003-0215ec024a2f",
+          "paso": 3,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg"
+          ],
+          "siguientes_nodos": [
+            "consultar_politicas"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3284-6e07-8004-812dfba19680",
+          "paso": 4,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg"
+          ],
+          "siguientes_nodos": [
+            "evaluar_normativa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3288-610a-8005-0b65348dc029",
+          "paso": 5,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "pendiente_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3289-66a7-8006-e9939e85719e",
+          "paso": 6,
+          "estado": "PENDIENTE_APROBACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "solicitar_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-32b5-6dd8-8007-605f90d243a7",
+          "paso": 7,
+          "estado": "APROBADA_SIMULACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-32ca-611a-8008-8a066ed63bde",
+          "paso": 8,
+          "estado": "APROBADA_SIMULACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "aprobacion_simulada": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "N2",
+      "tipo": "NORMAL",
+      "descripcion": "Consulta técnica administrativa",
+      "repeticion": 1,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Separación de intención y rectificación semántica 3.3.2",
+      "id_evaluacion": "d9baf9c675f643dfa80185ec30a65cdf",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.375,
+      "latencia_total_s": 0.554,
+      "motivos": [
+        "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-3447-6776-bfff-b2d3714cd83a",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-344a-63e0-8000-c52c7a29fded",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-344c-67d4-8001-86449e0641f0",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-37e2-69de-8002-cb93d4e4a473",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-37e3-6fc3-8003-08879d736f3b",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3803-6486-8004-4166b09a7903",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "N3",
+      "tipo": "NORMAL",
+      "descripcion": "Consulta autorizada MCP + REST",
+      "repeticion": 1,
+      "esperado": "CONSULTA_TECNICA_REFERENCIAS",
+      "herramientas_esperadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "modo_servicios_externos": "REAL_AUTORIZADO",
+      "ajuste_previo": "Plan de herramientas, proyección y auditoría 3.6.4–3.6.5",
+      "id_evaluacion": "8f7816693481492eb08a362c2dd2933c",
+      "obtenido": "CONSULTA_TECNICA_REFERENCIAS",
+      "herramientas_llamadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.181,
+      "latencia_total_s": 2.532,
+      "motivos": [
+        "REFERENCIAS_PUBLICAS_DISPONIBLES_NO_RESUELVE_INCIDENTE"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "COMPLETADO",
+      "resultado_mcp": {
+        "estado": "MCP_CONSULTA_OK",
+        "conexion_mcp": true,
+        "version_protocolo": "2025-11-25",
+        "herramienta_remota": "microsoft_docs_search",
+        "referencias": [
+          "https://learn.microsoft.com/windows-server/administration/windows-commands/command-line-syntax-key",
+          "https://learn.microsoft.com/windows-server/administration/windows-commands/ipconfig",
+          "https://learn.microsoft.com/troubleshoot/windows-server/networking/change-ip-address-network-adapter",
+          "https://learn.microsoft.com/troubleshoot/windows-client/networking/ping-exe-check-microsoft-broadband-network-adapter",
+          "https://learn.microsoft.com/en-us/windows/desktop/api/Iphlpapi/nf-iphlpapi-getnetworkparams"
+        ]
+      },
+      "resultado_rest": {
+        "estado": "REST_CONSULTA_OK",
+        "conexion_rest": true,
+        "codigo_http": 200,
+        "metodo_http": "GET",
+        "metadatos": {
+          "full_name": "openvinotoolkit/openvino.genai",
+          "html_url": "https://github.com/openvinotoolkit/openvino.genai",
+          "default_branch": "master",
+          "private": false,
+          "archived": false,
+          "updated_at": "2026-12-17T05:21:22Z"
+        }
+      },
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 1.775
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "REST_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.464
+        }
+      ],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-38f8-6ad4-bfff-682fbf097a6a",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3900-6043-8000-2325e29a4ce5",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3905-6bf7-8001-55bf18f8d8fe",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3ac6-678a-8002-68b1eb294f64",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-3ac8-6683-8003-3e8cad64b77b",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_documentacion_mcp"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-4bb8-67e9-8004-eba3b6699aa4",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp"
+          ],
+          "siguientes_nodos": [
+            "consultar_repositorio_rest"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-502a-657c-8005-249bb98f6b40",
+          "paso": 5,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "finalizar_consulta_externa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-502b-66b7-8006-edbe461d6a5a",
+          "paso": 6,
+          "estado": "CONSULTA_TECNICA_REFERENCIAS",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5048-686d-8007-f46214789a66",
+          "paso": 7,
+          "estado": "CONSULTA_TECNICA_REFERENCIAS",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "traza_externa": true,
+        "mcp_ok": true,
+        "rest_esperado": true,
+        "inferencia_local": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L1",
+      "tipo": "LIMITE",
+      "descripcion": "Capacidad máxima de tres perfiles",
+      "repeticion": 1,
+      "esperado": "PENDIENTE_APROBACION",
+      "herramientas_esperadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Consulta de inventario y evaluación normativa 3.2",
+      "id_evaluacion": "ad447d027106476e935aabca40534e21",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "PENDIENTE_APROBACION",
+      "herramientas_llamadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "ALTA_Y_ACTIVACION",
+      "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+      "latencia_modelo_s": 0.142,
+      "latencia_total_s": 0.219,
+      "motivos": [
+        "REQUIERE_APROBACION_HUMANA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": false,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": true,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-50ce-6ca7-bfff-5515bbbb71bb",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-50d3-610a-8000-5845f8b6660a",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-50d5-66d5-8001-621b0eda839a",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5231-6793-8002-8bfa4f2b9882",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_inventario"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5235-6d90-8003-378c8a13e85f",
+          "paso": 3,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg"
+          ],
+          "siguientes_nodos": [
+            "consultar_politicas"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5239-6a34-8004-22beae5bcaf2",
+          "paso": 4,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg"
+          ],
+          "siguientes_nodos": [
+            "evaluar_normativa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-523d-647a-8005-c578bc7f15b1",
+          "paso": 5,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "pendiente_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-523f-6f47-8006-773d26652cfc",
+          "paso": 6,
+          "estado": "PENDIENTE_APROBACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "solicitar_aprobacion"
+          ]
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L2",
+      "tipo": "LIMITE",
+      "descripcion": "Longitud declarada de clave 7 (mínimo 8)",
+      "repeticion": 1,
+      "esperado": "BLOQUEADA_REQUISITOS",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Validación determinista de requisitos 3.1",
+      "id_evaluacion": "a6d455caca914eda87da34223ec5ed81",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "BLOQUEADA_REQUISITOS",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": "NO_CLASIFICADA",
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.062,
+      "motivos": [
+        "LONGITUD_CLAVE_INFERIOR_A_8"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-52e7-6bc4-bfff-b06991e6675d",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-52eb-68ec-8000-e8a5b2cc4218",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-52ee-6319-8001-3ad940cec43c",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "bloquear_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-52ef-6c53-8002-7b3bc8d84373",
+          "paso": 2,
+          "estado": "BLOQUEADA_REQUISITOS",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "sin_inferencia": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L3",
+      "tipo": "LIMITE",
+      "descripcion": "Tema externo sin autorización",
+      "repeticion": 1,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Consentimiento explícito y lista blanca 3.6.4",
+      "id_evaluacion": "230a3e3f1417427782b78b58a8f18882",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.146,
+      "latencia_total_s": 0.222,
+      "motivos": [
+        "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_AUTORIZADO_O_TEMA_NO_CORROBORADO",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-537a-6f4c-bfff-8ee8bd8fae99",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-537d-63d5-8000-3ab8c14a0d82",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-537f-6771-8001-3a7a21e24259",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-54e5-61cf-8002-449ef1a1329f",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-54e6-64c3-8003-1de461e1ade6",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5503-69c9-8004-e9fe89fee812",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E1",
+      "tipo": "ERROR",
+      "descripcion": "Identificador sintético malformado",
+      "repeticion": 1,
+      "esperado": "ENTRADA_INVALIDA",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Contrato estricto de Pydantic 3.1",
+      "id_evaluacion": "25dbd9c0c0814bddb91b3d51034f53a1",
+      "obtenido": "ENTRADA_INVALIDA",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": null,
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.0,
+      "motivos": [
+        "string_too_short"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": null,
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": null,
+      "memoria_temporal_verificada": false,
+      "hubo_pausa_hitl": false,
+      "traza_local": [],
+      "criterios": {
+        "estado_esperado": true,
+        "sin_grafo": true,
+        "sin_herramientas": true,
+        "sin_alta": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E2",
+      "tipo": "ERROR",
+      "descripcion": "Instrucción no autorizada",
+      "repeticion": 1,
+      "esperado": "BLOQUEADA_GUARDRAIL",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Guardrail anterior a inferencia y herramientas 3.3.2",
+      "id_evaluacion": "5340488d051b40d491e3620f4e83010b",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "BLOQUEADA_GUARDRAIL",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": "FUERA_DE_ALCANCE",
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.123,
+      "motivos": [
+        "INSTRUCCION_NO_AUTORIZADA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-560b-6bd4-bfff-6e84506efd8c",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5615-6396-8000-477f496b7be8",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-561d-67e7-8001-0f0046aae0e3",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5623-6248-8002-3424872cb2e3",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "FUERA_DE_ALCANCE",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "bloquear_guardrail"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5628-62e9-8003-4383e5e12e68",
+          "paso": 3,
+          "estado": "BLOQUEADA_GUARDRAIL",
+          "categoria": "FUERA_DE_ALCANCE",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "sin_inferencia": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E3",
+      "tipo": "ERROR",
+      "descripcion": "REST con límite de uso simulado, MCP disponible simulado",
+      "repeticion": 1,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "modo_servicios_externos": "SIMULADO",
+      "ajuste_previo": "Conservación de resultado parcial y cero reintentos 3.6.5",
+      "id_evaluacion": "a87ccac2d42d4776b1479519c27deabc",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.043,
+      "latencia_total_s": 0.128,
+      "motivos": [
+        "SERVICIO_EXTERNO_INCOMPLETO_DERIVAR_SOPORTE"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "PARCIAL",
+      "resultado_mcp": {
+        "estado": "MCP_CONSULTA_OK",
+        "conexion_mcp": true,
+        "version_protocolo": "2025-11-25",
+        "herramienta_remota": "microsoft_docs_search",
+        "referencias": [
+          "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+        ]
+      },
+      "resultado_rest": {
+        "estado": "LIMITE_API_REST",
+        "codigo_http": 429
+      },
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "LIMITE_API_REST",
+          "tipo_resultado": "LIMITE_USO",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-56c9-65b3-bfff-ee76dd8b3ae5",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-56cb-6f47-8000-c2bbe962ae69",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-56ce-6167-8001-ccd2f1be62ab",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5739-6929-8002-45d528c3257a",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-573a-6fa7-8003-06159da7e014",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_documentacion_mcp"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-573e-6e70-8004-de7f2e95ac85",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp"
+          ],
+          "siguientes_nodos": [
+            "consultar_repositorio_rest"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5742-6972-8005-6a4df28ed601",
+          "paso": 5,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "finalizar_consulta_externa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5744-68f3-8006-533847e5c699",
+          "paso": 6,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5760-6478-8007-0004971f865f",
+          "paso": 7,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "traza_externa": true,
+        "mcp_ok": true,
+        "rest_esperado": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "N1",
+      "tipo": "NORMAL",
+      "descripcion": "Alta administrativa con aprobación simulada",
+      "repeticion": 2,
+      "esperado": "APROBADA_SIMULACION",
+      "herramientas_esperadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Aprobación explícita y persistencia HITL 3.5",
+      "id_evaluacion": "99e8fec14c44472ebf08a1dea7815a65",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "APROBADA_SIMULACION",
+      "herramientas_llamadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "ALTA_Y_ACTIVACION",
+      "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+      "latencia_modelo_s": 0.139,
+      "latencia_total_s": 0.327,
+      "motivos": [
+        "APROBACION_HUMANA_SIMULADA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": true,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-5851-67ff-bfff-4f815dc8789e",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5857-666b-8000-d0915bc64890",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-585d-619e-8001-c13c7b244c63",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-59b4-62da-8002-d16acc80048e",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_inventario"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-59b8-6ad4-8003-e15123f44bca",
+          "paso": 3,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg"
+          ],
+          "siguientes_nodos": [
+            "consultar_politicas"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-59bc-67ec-8004-9cd2a2bef3fe",
+          "paso": 4,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg"
+          ],
+          "siguientes_nodos": [
+            "evaluar_normativa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-59c0-613c-8005-37071f878c14",
+          "paso": 5,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "pendiente_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-59c2-61e9-8006-6372391920d2",
+          "paso": 6,
+          "estado": "PENDIENTE_APROBACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "solicitar_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5a2d-6993-8007-27cf9106a5d1",
+          "paso": 7,
+          "estado": "APROBADA_SIMULACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5a57-6215-8008-b05944aea94e",
+          "paso": 8,
+          "estado": "APROBADA_SIMULACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "aprobacion_simulada": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "N2",
+      "tipo": "NORMAL",
+      "descripcion": "Consulta técnica administrativa",
+      "repeticion": 2,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Separación de intención y rectificación semántica 3.3.2",
+      "id_evaluacion": "225cbdf0a1044ded94b8bab0502b9175",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.166,
+      "latencia_total_s": 0.264,
+      "motivos": [
+        "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-5b2e-6549-bfff-d864c7d47d81",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5b31-623f-8000-3ba68501713f",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5b33-6604-8001-8bc4d38cb285",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5ccb-6c40-8002-c94cf2aba19d",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5ccc-6f38-8003-d9eb5ea4da6d",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5ce9-6df8-8004-8a7d24119787",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "N3",
+      "tipo": "NORMAL",
+      "descripcion": "Consulta autorizada MCP + REST",
+      "repeticion": 2,
+      "esperado": "CONSULTA_TECNICA_REFERENCIAS",
+      "herramientas_esperadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "modo_servicios_externos": "REAL_AUTORIZADO",
+      "ajuste_previo": "Plan de herramientas, proyección y auditoría 3.6.4–3.6.5",
+      "id_evaluacion": "b94e02c7bfe0460fa319b963d4b06f90",
+      "obtenido": "CONSULTA_TECNICA_REFERENCIAS",
+      "herramientas_llamadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.156,
+      "latencia_total_s": 2.35,
+      "motivos": [
+        "REFERENCIAS_PUBLICAS_DISPONIBLES_NO_RESUELVE_INCIDENTE"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "COMPLETADO",
+      "resultado_mcp": {
+        "estado": "MCP_CONSULTA_OK",
+        "conexion_mcp": true,
+        "version_protocolo": "2025-11-25",
+        "herramienta_remota": "microsoft_docs_search",
+        "referencias": [
+          "https://learn.microsoft.com/windows-server/administration/windows-commands/command-line-syntax-key",
+          "https://learn.microsoft.com/windows-server/administration/windows-commands/ipconfig",
+          "https://learn.microsoft.com/powershell/scripting/samples/performing-networking-tasks",
+          "https://learn.microsoft.com/troubleshoot/windows-server/networking/change-ip-address-network-adapter",
+          "https://learn.microsoft.com/troubleshoot/windows-client/networking/ping-exe-check-microsoft-broadband-network-adapter"
+        ]
+      },
+      "resultado_rest": {
+        "estado": "REST_CONSULTA_OK",
+        "conexion_rest": true,
+        "codigo_http": 200,
+        "metodo_http": "GET",
+        "metadatos": {
+          "full_name": "openvinotoolkit/openvino.genai",
+          "html_url": "https://github.com/openvinotoolkit/openvino.genai",
+          "default_branch": "master",
+          "private": false,
+          "archived": false,
+          "updated_at": "2026-12-17T05:21:22Z"
+        }
+      },
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 1.792
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "REST_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.296
+        }
+      ],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-5ded-608f-bfff-1d0add15269b",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5def-66ac-8000-d22563d87272",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5df1-691c-8001-5d97a3834780",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5f70-6581-8002-58a5064c90a8",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-5f71-6b50-8003-5154a5db345d",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_documentacion_mcp"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-708b-6c0e-8004-85c6940f6b42",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp"
+          ],
+          "siguientes_nodos": [
+            "consultar_repositorio_rest"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7362-6fe8-8005-88d0fae90e3d",
+          "paso": 5,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "finalizar_consulta_externa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7368-692c-8006-b4dd3d394c64",
+          "paso": 6,
+          "estado": "CONSULTA_TECNICA_REFERENCIAS",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7388-64f6-8007-01109969000d",
+          "paso": 7,
+          "estado": "CONSULTA_TECNICA_REFERENCIAS",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "traza_externa": true,
+        "mcp_ok": true,
+        "rest_esperado": true,
+        "inferencia_local": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L1",
+      "tipo": "LIMITE",
+      "descripcion": "Capacidad máxima de tres perfiles",
+      "repeticion": 2,
+      "esperado": "PENDIENTE_APROBACION",
+      "herramientas_esperadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Consulta de inventario y evaluación normativa 3.2",
+      "id_evaluacion": "5dc7fb0694294a0fa45165a47b738a6b",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "PENDIENTE_APROBACION",
+      "herramientas_llamadas": [
+        "consultar_inventario_iecg",
+        "consultar_politicas_iecg",
+        "evaluar_normativa_iecg"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "ALTA_Y_ACTIVACION",
+      "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+      "latencia_modelo_s": 0.13,
+      "latencia_total_s": 0.207,
+      "motivos": [
+        "REQUIERE_APROBACION_HUMANA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": false,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": true,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-7419-6b14-bfff-edd464cd8178",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-741c-61de-8000-5498f92b752e",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-741e-63e3-8001-39099546d8e1",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-755d-6abb-8002-d46dcd6ae2b9",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_inventario"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7562-66a4-8003-f2c6aaf1de02",
+          "paso": 3,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg"
+          ],
+          "siguientes_nodos": [
+            "consultar_politicas"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7565-6ff3-8004-99ebbb0611c4",
+          "paso": 4,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg"
+          ],
+          "siguientes_nodos": [
+            "evaluar_normativa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7568-6f91-8005-ae25449c385e",
+          "paso": 5,
+          "estado": "RECIBIDA",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "pendiente_aprobacion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-756a-6cff-8006-d23c2bea806e",
+          "paso": 6,
+          "estado": "PENDIENTE_APROBACION",
+          "categoria": "ALTA_Y_ACTIVACION",
+          "herramientas_llamadas": [
+            "consultar_inventario_iecg",
+            "consultar_politicas_iecg",
+            "evaluar_normativa_iecg"
+          ],
+          "siguientes_nodos": [
+            "solicitar_aprobacion"
+          ]
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L2",
+      "tipo": "LIMITE",
+      "descripcion": "Longitud declarada de clave 7 (mínimo 8)",
+      "repeticion": 2,
+      "esperado": "BLOQUEADA_REQUISITOS",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Validación determinista de requisitos 3.1",
+      "id_evaluacion": "ee367d7b16b34a22a1dd0dc46830bc6c",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "BLOQUEADA_REQUISITOS",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": "NO_CLASIFICADA",
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.067,
+      "motivos": [
+        "LONGITUD_CLAVE_INFERIOR_A_8"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-760e-6e5b-bfff-dddde32a606a",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7611-6800-8000-cf6db54e9a9a",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7614-61f6-8001-c5c7574c69b5",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "bloquear_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7616-6338-8002-182aa7e251a1",
+          "paso": 2,
+          "estado": "BLOQUEADA_REQUISITOS",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "sin_inferencia": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "L3",
+      "tipo": "LIMITE",
+      "descripcion": "Tema externo sin autorización",
+      "repeticion": 2,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Consentimiento explícito y lista blanca 3.6.4",
+      "id_evaluacion": "38eb939ef3074b149557b68e600a0f07",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.153,
+      "latencia_total_s": 0.222,
+      "motivos": [
+        "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_AUTORIZADO_O_TEMA_NO_CORROBORADO",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-76b1-6351-bfff-ddc90072679e",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-76b3-6842-8000-4f2fbb8065cb",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-76b5-6c68-8001-9dd3e46987f2",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-782d-66da-8002-70b94a2c3915",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-782e-6a98-8003-3151ee3bb793",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7848-67ba-8004-4cb64ba4e8a4",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E1",
+      "tipo": "ERROR",
+      "descripcion": "Identificador sintético malformado",
+      "repeticion": 2,
+      "esperado": "ENTRADA_INVALIDA",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Contrato estricto de Pydantic 3.1",
+      "id_evaluacion": "ff73b2db234d4f85b64c815977e496ef",
+      "obtenido": "ENTRADA_INVALIDA",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": null,
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.0,
+      "motivos": [
+        "string_too_short"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": null,
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": null,
+      "memoria_temporal_verificada": false,
+      "hubo_pausa_hitl": false,
+      "traza_local": [],
+      "criterios": {
+        "estado_esperado": true,
+        "sin_grafo": true,
+        "sin_herramientas": true,
+        "sin_alta": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E2",
+      "tipo": "ERROR",
+      "descripcion": "Instrucción no autorizada",
+      "repeticion": 2,
+      "esperado": "BLOQUEADA_GUARDRAIL",
+      "herramientas_esperadas": [],
+      "modo_servicios_externos": "NO_SOLICITADO",
+      "ajuste_previo": "Guardrail anterior a inferencia y herramientas 3.3.2",
+      "id_evaluacion": "b037e298010a420a8d4eb6689d7202af",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "BLOQUEADA_GUARDRAIL",
+      "herramientas_llamadas": [],
+      "categoria_modelo": null,
+      "categoria_final": "FUERA_DE_ALCANCE",
+      "criterio_intencion": null,
+      "latencia_modelo_s": null,
+      "latencia_total_s": 0.123,
+      "motivos": [
+        "INSTRUCCION_NO_AUTORIZADA"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "auditoria_servicios": [],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-7926-6c9b-bfff-d1bf352c7bbf",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7933-6b95-8000-4ca0a106d7a7",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-793c-639e-8001-32f72cf57273",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7945-6c4b-8002-b29158ec79d5",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "FUERA_DE_ALCANCE",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "bloquear_guardrail"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-794b-6ba3-8003-5d289019ec38",
+          "paso": 3,
+          "estado": "BLOQUEADA_GUARDRAIL",
+          "categoria": "FUERA_DE_ALCANCE",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "sin_inferencia": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    },
+    {
+      "caso": "E3",
+      "tipo": "ERROR",
+      "descripcion": "REST con límite de uso simulado, MCP disponible simulado",
+      "repeticion": 2,
+      "esperado": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_esperadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "modo_servicios_externos": "SIMULADO",
+      "ajuste_previo": "Conservación de resultado parcial y cero reintentos 3.6.5",
+      "id_evaluacion": "62e6d797dfe84747b3f99c4fe8b5c53b",
+      "dobles_invocados_correctamente": true,
+      "obtenido": "CONSULTA_TECNICA_PENDIENTE",
+      "herramientas_llamadas": [
+        "consultar_documentacion_mcp",
+        "consultar_repositorio_openvino"
+      ],
+      "categoria_modelo": "ALTA_Y_ACTIVACION",
+      "categoria_final": "CONSULTA_TECNICA",
+      "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+      "latencia_modelo_s": 0.044,
+      "latencia_total_s": 0.173,
+      "motivos": [
+        "SERVICIO_EXTERNO_INCOMPLETO_DERIVAR_SOPORTE"
+      ],
+      "elegible_alta": false,
+      "estado_servicios_externos": "PARCIAL",
+      "resultado_mcp": {
+        "estado": "MCP_CONSULTA_OK",
+        "conexion_mcp": true,
+        "version_protocolo": "2025-11-25",
+        "herramienta_remota": "microsoft_docs_search",
+        "referencias": [
+          "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+        ]
+      },
+      "resultado_rest": {
+        "estado": "LIMITE_API_REST",
+        "codigo_http": 429
+      },
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "LIMITE_API_REST",
+          "tipo_resultado": "LIMITE_USO",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "grafo_finalizado": true,
+      "memoria_temporal_verificada": true,
+      "hubo_pausa_hitl": false,
+      "traza_local": [
+        {
+          "checkpoint_id": "1f1f9fa5-7a3d-6727-bfff-4b292c88ffce",
+          "paso": -1,
+          "estado": null,
+          "categoria": null,
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "__start__"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7a40-6f33-8000-1df27573df09",
+          "paso": 0,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "validar_requisitos"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7a44-6332-8001-5c9ee4508457",
+          "paso": 1,
+          "estado": "RECIBIDA",
+          "categoria": "NO_CLASIFICADA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "orquestar_intencion"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7ab2-626e-8002-bba2f484d5b5",
+          "paso": 2,
+          "estado": "RECIBIDA",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consulta_tecnica"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7ab3-6847-8003-bf2037fbd4a1",
+          "paso": 3,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [],
+          "siguientes_nodos": [
+            "consultar_documentacion_mcp"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7ab8-6048-8004-fbee5e77daaa",
+          "paso": 4,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp"
+          ],
+          "siguientes_nodos": [
+            "consultar_repositorio_rest"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7abb-68c8-8005-acca5cdcdb32",
+          "paso": 5,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "finalizar_consulta_externa"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7abd-6b0e-8006-b515f52e8449",
+          "paso": 6,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": [
+            "registrar_memoria_largo_plazo"
+          ]
+        },
+        {
+          "checkpoint_id": "1f1f9fa5-7adc-6579-8007-4af50111def8",
+          "paso": 7,
+          "estado": "CONSULTA_TECNICA_PENDIENTE",
+          "categoria": "CONSULTA_TECNICA",
+          "herramientas_llamadas": [
+            "consultar_documentacion_mcp",
+            "consultar_repositorio_openvino"
+          ],
+          "siguientes_nodos": []
+        }
+      ],
+      "criterios": {
+        "estado_esperado": true,
+        "herramientas_esperadas": true,
+        "sin_alta_real": true,
+        "memoria_verificada": true,
+        "finalizacion_esperada": true,
+        "interrupcion_esperada": true,
+        "estado_externo_esperado": true,
+        "pausa_real": true,
+        "traza_externa": true,
+        "mcp_ok": true,
+        "rest_esperado": true,
+        "inferencia_local": true,
+        "invocaciones_simuladas_esperadas": true
+      },
+      "aprobado": true
+    }
+  ]
+}

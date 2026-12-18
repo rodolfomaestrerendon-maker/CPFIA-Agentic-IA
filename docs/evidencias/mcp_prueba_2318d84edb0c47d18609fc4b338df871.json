@@ -1,0 +1,30 @@
+{
+  "etapa": "3.6.2",
+  "modo": "PRUEBA_CLIENTE_MCP_SIN_INFERENCIA",
+  "fecha_utc": "2026-12-17T08:26:09.793046+00:00",
+  "servidor": "https://learn.microsoft.com/api/mcp",
+  "transporte": "STREAMABLE_HTTP",
+  "sdk_mcp": "1.29.0",
+  "tema": "red_windows",
+  "estado": "MCP_CONSULTA_OK",
+  "conexion_mcp": true,
+  "version_protocolo": "2025-11-25",
+  "herramientas_descubiertas": [
+    "microsoft_docs_search",
+    "microsoft_docs_fetch",
+    "microsoft_code_sample_search"
+  ],
+  "herramienta_llamada": "microsoft_docs_search",
+  "consulta_publica": "Windows ipconfig command view network adapter IP configuration",
+  "bloques_respuesta": 1,
+  "referencias": [
+    "https://learn.microsoft.com/windows-server/administration/windows-commands/command-line-syntax-key",
+    "https://learn.microsoft.com/windows-server/administration/windows-commands/ipconfig",
+    "https://learn.microsoft.com/troubleshoot/windows-server/networking/change-ip-address-network-adapter",
+    "https://learn.microsoft.com/troubleshoot/windows-client/networking/ping-exe-check-microsoft-broadband-network-adapter",
+    "https://learn.microsoft.com/en-us/windows/desktop/api/Iphlpapi/nf-iphlpapi-getnetworkparams"
+  ],
+  "contenido_remoto_persistido": false,
+  "resultado_verificado": true,
+  "duracion_s": 1.428
+}

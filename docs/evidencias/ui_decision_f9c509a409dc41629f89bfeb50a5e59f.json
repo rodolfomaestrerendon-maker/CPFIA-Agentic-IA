@@ -1,0 +1,87 @@
+{
+  "etapa": "3.7.1",
+  "origen": "INTERFAZ_TKINTER",
+  "modo": "REANUDACION_HUMANA_SIMULADA_SIN_INFERENCIA",
+  "fecha_decision_utc": "2026-12-17T09:47:02.534838+00:00",
+  "solicitud_id": "43dab0ddb39341419bb212a442398b18",
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "RECHAZADA_SIMULACION",
+  "motivos": [
+    "RECHAZO_HUMANO_SIMULADO"
+  ],
+  "elegible_alta": false,
+  "elegible_tecnica": true,
+  "inventario": {
+    "id_dispositivo": "1045",
+    "registrado": true,
+    "vigente": true,
+    "max_perfiles": 3
+  },
+  "politicas": {
+    "version": "DEMO-U3-v1",
+    "longitud_id": 4,
+    "longitud_minima_clave": 8
+  },
+  "herramientas_llamadas": [
+    "consultar_inventario_iecg",
+    "consultar_politicas_iecg",
+    "evaluar_normativa_iecg"
+  ],
+  "error_operacion": null,
+  "categoria": "ALTA_Y_ACTIVACION",
+  "estado_clasificacion": "VALIDA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 0.324,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "bd91bf8278534c0abcc63d5302f2f8be",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "dfe3f5eb6fa848d5b8149a5380c949d7",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "bf5124a2868a4ba2896fce41d32da619",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "0f9d7605ac88469ab4a095358ead6a37",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_REFERENCIAS"
+    },
+    {
+      "thread_id": "7140d4784a1c4eae9bc8bf6931c0aadc",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "RECHAZADA_SIMULACION"
+    }
+  ],
+  "memorias_previas_recuperadas": 5,
+  "decision_humana": "RECHAZADA",
+  "aprobacion_simulada": false,
+  "tema_soporte": null,
+  "estado_servicios_externos": "NO_APLICA",
+  "plan_servicios_externos": [],
+  "resultado_mcp": null,
+  "resultado_rest": null,
+  "auditoria_servicios": [],
+  "traza_externa_verificada": null,
+  "thread_id": "43dab0ddb39341419bb212a442398b18",
+  "checkpoint_id": "1f1f9fec-f9aa-6f8b-8008-972db642f136",
+  "memoria_persistida": true,
+  "checkpoints_guardados": 10,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "requiere_decision_humana": false,
+  "interrupcion": null
+}

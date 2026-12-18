@@ -1,0 +1,105 @@
+{
+  "solicitud_id": "0f9d7605ac88469ab4a095358ead6a37",
+  "fecha_utc": "2026-12-17T08:49:49.791369+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.6.4",
+  "modo_inferencia": "QWEN_LOCAL",
+  "elegible_tecnica": false,
+  "elegible_alta": false,
+  "thread_id": "0f9d7605ac88469ab4a095358ead6a37",
+  "memoria_persistida": true,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "CONSULTA_TECNICA_REFERENCIAS",
+  "motivos": [
+    "REFERENCIAS_PUBLICAS_DISPONIBLES_NO_RESUELVE_INCIDENTE"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [
+    "consultar_documentacion_mcp",
+    "consultar_repositorio_openvino"
+  ],
+  "error_operacion": null,
+  "categoria": "CONSULTA_TECNICA",
+  "estado_clasificacion": "VALIDA_REGLA_CONSULTA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.337,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "7140d4784a1c4eae9bc8bf6931c0aadc",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "RECHAZADA_SIMULACION"
+    },
+    {
+      "thread_id": "fa5c885ce5c94f11af693c29577b1c35",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "ab06d24754b8484e87197e92ae7d9983",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    },
+    {
+      "thread_id": "cf8af46997a24659921a5c1548a37343",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "978b1e6608024791839557643691f7bf",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    }
+  ],
+  "memorias_previas_recuperadas": 5,
+  "decision_humana": "NO_APLICA",
+  "aprobacion_simulada": false,
+  "tema_soporte": "red_y_openvino",
+  "estado_servicios_externos": "COMPLETADO",
+  "plan_servicios_externos": [
+    "consultar_documentacion_mcp",
+    "consultar_repositorio_openvino"
+  ],
+  "resultado_mcp": {
+    "estado": "MCP_CONSULTA_OK",
+    "conexion_mcp": true,
+    "version_protocolo": "2025-11-25",
+    "herramienta_remota": "microsoft_docs_search",
+    "referencias": [
+      "https://learn.microsoft.com/windows-server/administration/windows-commands/command-line-syntax-key",
+      "https://learn.microsoft.com/windows-server/administration/windows-commands/ipconfig",
+      "https://learn.microsoft.com/troubleshoot/windows-server/networking/change-ip-address-network-adapter",
+      "https://learn.microsoft.com/troubleshoot/windows-client/networking/ping-exe-check-microsoft-broadband-network-adapter",
+      "https://learn.microsoft.com/en-us/windows/desktop/api/Iphlpapi/nf-iphlpapi-getnetworkparams"
+    ]
+  },
+  "resultado_rest": {
+    "estado": "REST_CONSULTA_OK",
+    "conexion_rest": true,
+    "codigo_http": 200,
+    "metodo_http": "GET",
+    "metadatos": {
+      "full_name": "openvinotoolkit/openvino.genai",
+      "html_url": "https://github.com/openvinotoolkit/openvino.genai",
+      "default_branch": "master",
+      "private": false,
+      "archived": false,
+      "updated_at": "2026-12-17T05:21:22Z"
+    }
+  },
+  "checkpoint_id": "1f1f9f6d-4cda-6bee-8007-aa72cfd902ce",
+  "checkpoints_guardados": 9,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "requiere_decision_humana": false,
+  "interrupcion": null,
+  "archivo_memoria": "data/memoria_agent.sqlite3",
+  "archivo_store": "data/store_operativo.sqlite3"
+}

@@ -1,0 +1,200 @@
+{
+  "etapa": "3.6.5",
+  "modo": "SIMULACION_FALLOS_SIN_RED_SIN_MODELO_REAL",
+  "fecha_utc": "2026-12-17T09:04:53.434119+00:00",
+  "escenarios": 7,
+  "aprobados": 7,
+  "resultado_verificado": true,
+  "resultados": [
+    {
+      "escenario": "ambos_ok",
+      "estado": "CONSULTA_TECNICA_REFERENCIAS",
+      "estado_servicios_externos": "COMPLETADO",
+      "resultado_mcp": "MCP_CONSULTA_OK",
+      "resultado_rest": "REST_CONSULTA_OK",
+      "invocaciones_simuladas": 2,
+      "reintentos": 0,
+      "traza_externa_verificada": true,
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.002
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "REST_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "mcp_timeout",
+      "estado": "CONSULTA_TECNICA_PENDIENTE",
+      "estado_servicios_externos": "PARCIAL",
+      "resultado_mcp": "TIEMPO_AGOTADO_MCP",
+      "resultado_rest": "REST_CONSULTA_OK",
+      "invocaciones_simuladas": 2,
+      "reintentos": 0,
+      "traza_externa_verificada": true,
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "TIEMPO_AGOTADO_MCP",
+          "tipo_resultado": "TIEMPO_ESPERA",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "REST_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "rest_cuota",
+      "estado": "CONSULTA_TECNICA_PENDIENTE",
+      "estado_servicios_externos": "PARCIAL",
+      "resultado_mcp": "MCP_CONSULTA_OK",
+      "resultado_rest": "LIMITE_API_REST",
+      "invocaciones_simuladas": 2,
+      "reintentos": 0,
+      "traza_externa_verificada": true,
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "MCP_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "LIMITE_API_REST",
+          "tipo_resultado": "LIMITE_USO",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "ambos_caidos",
+      "estado": "CONSULTA_TECNICA_PENDIENTE",
+      "estado_servicios_externos": "ERROR",
+      "resultado_mcp": "ERROR_CONEXION_MCP",
+      "resultado_rest": "SERVICIO_REST_NO_DISPONIBLE",
+      "invocaciones_simuladas": 2,
+      "reintentos": 0,
+      "traza_externa_verificada": true,
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "ERROR_CONEXION_MCP",
+          "tipo_resultado": "DISPONIBILIDAD",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "SERVICIO_REST_NO_DISPONIBLE",
+          "tipo_resultado": "DISPONIBILIDAD",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "respuesta_invalida",
+      "estado": "CONSULTA_TECNICA_PENDIENTE",
+      "estado_servicios_externos": "PARCIAL",
+      "resultado_mcp": "RESPUESTA_MCP_INVALIDA",
+      "resultado_rest": "REST_CONSULTA_OK",
+      "invocaciones_simuladas": 2,
+      "reintentos": 0,
+      "traza_externa_verificada": true,
+      "auditoria_servicios": [
+        {
+          "herramienta": "consultar_documentacion_mcp",
+          "estado": "RESPUESTA_MCP_INVALIDA",
+          "tipo_resultado": "CONTRATO_RESPUESTA",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        },
+        {
+          "herramienta": "consultar_repositorio_openvino",
+          "estado": "REST_CONSULTA_OK",
+          "tipo_resultado": "OK",
+          "invocaciones": 1,
+          "reintentos": 0,
+          "duracion_s": 0.001
+        }
+      ],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "sin_permiso",
+      "estado": "CONSULTA_TECNICA_PENDIENTE",
+      "estado_servicios_externos": "NO_AUTORIZADO_O_TEMA_NO_CORROBORADO",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "invocaciones_simuladas": 0,
+      "reintentos": 0,
+      "traza_externa_verificada": null,
+      "auditoria_servicios": [],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    },
+    {
+      "escenario": "guardrail",
+      "estado": "BLOQUEADA_GUARDRAIL",
+      "estado_servicios_externos": "NO_APLICA",
+      "resultado_mcp": null,
+      "resultado_rest": null,
+      "invocaciones_simuladas": 0,
+      "reintentos": 0,
+      "traza_externa_verificada": null,
+      "auditoria_servicios": [],
+      "elegible_alta": false,
+      "memoria_temporal_verificada": true,
+      "grafo_finalizado": true,
+      "resultado_verificado": true
+    }
+  ]
+}

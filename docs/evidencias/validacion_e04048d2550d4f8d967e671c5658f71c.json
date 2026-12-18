@@ -1,0 +1,14 @@
+{
+  "solicitud_id": "e04048d2550d4f8d967e671c5658f71c",
+  "fecha_utc": "2026-12-17T05:32:33.753378+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "elegible_alta": false,
+  "id_dispositivo": "1046",
+  "numero_usuarios": 1,
+  "red_configurada": true,
+  "clave_cumple_minimo": false,
+  "estado": "BLOQUEADA_REQUISITOS",
+  "motivos": [
+    "LONGITUD_CLAVE_INFERIOR_A_8"
+  ]
+}

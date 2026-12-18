@@ -1,0 +1,44 @@
+{
+  "solicitud_id": "cf8af46997a24659921a5c1548a37343",
+  "fecha_utc": "2026-12-17T07:28:07.871598+00:00",
+  "modo": "SIMULACION_ADMINISTRATIVA",
+  "etapa": "3.4.1",
+  "modo_inferencia": "QWEN_LOCAL",
+  "elegible_tecnica": false,
+  "elegible_alta": false,
+  "thread_id": "cf8af46997a24659921a5c1548a37343",
+  "memoria_persistida": true,
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "CONSULTA_TECNICA_PENDIENTE",
+  "motivos": [
+    "DERIVAR_A_SOPORTE_ADMINISTRATIVO"
+  ],
+  "inventario": null,
+  "politicas": null,
+  "herramientas_llamadas": [],
+  "error_operacion": null,
+  "categoria": "CONSULTA_TECNICA",
+  "estado_clasificacion": "VALIDA_REGLA_CONSULTA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.243,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "CONSULTA_EXPLICITA_RECTIFICA_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "978b1e6608024791839557643691f7bf",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    }
+  ],
+  "memorias_previas_recuperadas": 1,
+  "checkpoint_id": "1f1f9eb6-9b8e-6b31-8004-3e00c61e11bb",
+  "checkpoints_guardados": 6,
+  "grafo_finalizado": true,
+  "archivo_memoria": "data/memoria_agent.sqlite3",
+  "archivo_store": "data/store_operativo.sqlite3"
+}

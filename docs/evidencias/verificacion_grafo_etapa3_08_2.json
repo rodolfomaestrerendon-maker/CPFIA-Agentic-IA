@@ -1,0 +1,224 @@
+{
+  "etapa": "3.8.2",
+  "fecha_local": "2026-12-17",
+  "metodo": "Comparación exacta de identificadores de nodos y tripletas (origen, destino, etiqueta). Se normalizan entidades HTML y sintaxis de flechas. La fuente original es el texto Mermaid pegado por el usuario; no se comparan bytes ni metadatos del archivo Windows.",
+  "origen_original": "grafo_etapa3_6_5.mmd (contenido Mermaid proporcionado por el usuario)",
+  "referencia_documentada": "iECG_Etapa3_08_2_Diagramas.zip / topologia_grafo.json",
+  "nodos_funcionales_original": 18,
+  "nodos_funcionales_documentados": 18,
+  "nodos_virtuales": [
+    "__end__",
+    "__start__"
+  ],
+  "nodos_totales_original": 20,
+  "nodos_totales_documentados": 20,
+  "transiciones_original": 32,
+  "transiciones_documentadas": 32,
+  "transiciones_condicionales": 21,
+  "transiciones_directas": 11,
+  "nodos_coincidentes": 20,
+  "transiciones_coincidentes": 32,
+  "nodos_solo_original": [],
+  "nodos_solo_documentado": [],
+  "transiciones_solo_original": [],
+  "transiciones_solo_documentado": [],
+  "topologia_coincide": true,
+  "transiciones_verificadas": [
+    {
+      "origen": "__start__",
+      "destino": "validar_requisitos",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "bloquear_error",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "bloquear_guardrail",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "bloquear_requisitos",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "consulta_tecnica",
+      "destino": "consultar_documentacion_mcp",
+      "etiqueta": "mcp",
+      "coincide": true
+    },
+    {
+      "origen": "consulta_tecnica",
+      "destino": "consultar_repositorio_rest",
+      "etiqueta": "rest",
+      "coincide": true
+    },
+    {
+      "origen": "consulta_tecnica",
+      "destino": "registrar_memoria_largo_plazo",
+      "etiqueta": "fin",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_documentacion_mcp",
+      "destino": "consultar_repositorio_rest",
+      "etiqueta": "rest",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_documentacion_mcp",
+      "destino": "finalizar_consulta_externa",
+      "etiqueta": "fin",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_inventario",
+      "destino": "bloquear_error",
+      "etiqueta": "error",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_inventario",
+      "destino": "consultar_politicas",
+      "etiqueta": "ok",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_politicas",
+      "destino": "bloquear_error",
+      "etiqueta": "error",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_politicas",
+      "destino": "evaluar_normativa",
+      "etiqueta": "ok",
+      "coincide": true
+    },
+    {
+      "origen": "consultar_repositorio_rest",
+      "destino": "finalizar_consulta_externa",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "evaluar_normativa",
+      "destino": "bloquear_error",
+      "etiqueta": "error",
+      "coincide": true
+    },
+    {
+      "origen": "evaluar_normativa",
+      "destino": "pendiente_aprobacion",
+      "etiqueta": "pendiente",
+      "coincide": true
+    },
+    {
+      "origen": "evaluar_normativa",
+      "destino": "rechazar_normativa",
+      "etiqueta": "rechazo",
+      "coincide": true
+    },
+    {
+      "origen": "finalizar_consulta_externa",
+      "destino": "registrar_memoria_largo_plazo",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "fuera_de_alcance",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "orquestar_intencion",
+      "destino": "bloquear_guardrail",
+      "etiqueta": "guardrail",
+      "coincide": true
+    },
+    {
+      "origen": "orquestar_intencion",
+      "destino": "consulta_tecnica",
+      "etiqueta": "tecnica",
+      "coincide": true
+    },
+    {
+      "origen": "orquestar_intencion",
+      "destino": "consultar_inventario",
+      "etiqueta": "alta",
+      "coincide": true
+    },
+    {
+      "origen": "orquestar_intencion",
+      "destino": "fuera_de_alcance",
+      "etiqueta": "fuera",
+      "coincide": true
+    },
+    {
+      "origen": "orquestar_intencion",
+      "destino": "revision_manual",
+      "etiqueta": "revision",
+      "coincide": true
+    },
+    {
+      "origen": "pendiente_aprobacion",
+      "destino": "solicitar_aprobacion",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "rechazar_normativa",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "registrar_memoria_largo_plazo",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "revision_manual",
+      "destino": "__end__",
+      "etiqueta": null,
+      "coincide": true
+    },
+    {
+      "origen": "solicitar_aprobacion",
+      "destino": "__end__",
+      "etiqueta": "fin",
+      "coincide": true
+    },
+    {
+      "origen": "solicitar_aprobacion",
+      "destino": "registrar_memoria_largo_plazo",
+      "etiqueta": "registrar",
+      "coincide": true
+    },
+    {
+      "origen": "validar_requisitos",
+      "destino": "bloquear_requisitos",
+      "etiqueta": "bloquear",
+      "coincide": true
+    },
+    {
+      "origen": "validar_requisitos",
+      "destino": "orquestar_intencion",
+      "etiqueta": "consultar",
+      "coincide": true
+    }
+  ],
+  "limitaciones": [
+    "La equivalencia topológica no comprueba el comportamiento del agente ni el archivo original byte por byte.",
+    "Las trazas LangSmith y una comparación independiente antes/después necesarias para el informe U4 no forman parte de esta verificación."
+  ]
+}

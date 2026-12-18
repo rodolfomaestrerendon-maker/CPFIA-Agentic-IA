@@ -1,0 +1,74 @@
+{
+  "etapa": "3.5",
+  "modo": "REANUDACION_HUMANA_SIMULADA_SIN_INFERENCIA",
+  "fecha_decision_utc": "2026-12-17T08:03:47.634189+00:00",
+  "solicitud_id": "7140d4784a1c4eae9bc8bf6931c0aadc",
+  "id_dispositivo": "1045",
+  "numero_usuarios": 2,
+  "red_configurada": true,
+  "clave_cumple_minimo": true,
+  "estado": "RECHAZADA_SIMULACION",
+  "motivos": [
+    "RECHAZO_HUMANO_SIMULADO"
+  ],
+  "elegible_alta": false,
+  "elegible_tecnica": true,
+  "inventario": {
+    "id_dispositivo": "1045",
+    "registrado": true,
+    "vigente": true,
+    "max_perfiles": 3
+  },
+  "politicas": {
+    "version": "DEMO-U3-v1",
+    "longitud_id": 4,
+    "longitud_minima_clave": 8
+  },
+  "herramientas_llamadas": [
+    "consultar_inventario_iecg",
+    "consultar_politicas_iecg",
+    "evaluar_normativa_iecg"
+  ],
+  "error_operacion": null,
+  "categoria": "ALTA_Y_ACTIVACION",
+  "estado_clasificacion": "VALIDA",
+  "modelo_intencion": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "latencia_modelo_s": 3.366,
+  "categoria_modelo": "ALTA_Y_ACTIVACION",
+  "estado_salida_modelo": "VALIDA",
+  "criterio_intencion": "ALTA_EXPLICITA_COINCIDE_MODELO",
+  "memoria_largo_plazo_estado": "REGISTRADA",
+  "memorias_previas": [
+    {
+      "thread_id": "fa5c885ce5c94f11af693c29577b1c35",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "APROBADA_SIMULACION"
+    },
+    {
+      "thread_id": "ab06d24754b8484e87197e92ae7d9983",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    },
+    {
+      "thread_id": "cf8af46997a24659921a5c1548a37343",
+      "categoria": "CONSULTA_TECNICA",
+      "estado": "CONSULTA_TECNICA_PENDIENTE"
+    },
+    {
+      "thread_id": "978b1e6608024791839557643691f7bf",
+      "categoria": "ALTA_Y_ACTIVACION",
+      "estado": "PENDIENTE_APROBACION"
+    }
+  ],
+  "memorias_previas_recuperadas": 4,
+  "decision_humana": "RECHAZADA",
+  "aprobacion_simulada": false,
+  "thread_id": "7140d4784a1c4eae9bc8bf6931c0aadc",
+  "checkpoint_id": "1f1f9f06-3274-675e-8008-d9eae1f51741",
+  "memoria_persistida": true,
+  "checkpoints_guardados": 10,
+  "grafo_finalizado": true,
+  "siguientes_nodos": [],
+  "requiere_decision_humana": false,
+  "interrupcion": null
+}

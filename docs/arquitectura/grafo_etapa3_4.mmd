@@ -1,0 +1,47 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	validar_requisitos(validar_requisitos)
+	orquestar_intencion(orquestar_intencion)
+	bloquear_guardrail(bloquear_guardrail)
+	fuera_de_alcance(fuera_de_alcance)
+	revision_manual(revision_manual)
+	consulta_tecnica(consulta_tecnica)
+	consultar_inventario(consultar_inventario)
+	consultar_politicas(consultar_politicas)
+	evaluar_normativa(evaluar_normativa)
+	bloquear_requisitos(bloquear_requisitos)
+	bloquear_error(bloquear_error)
+	rechazar_normativa(rechazar_normativa)
+	pendiente_aprobacion(pendiente_aprobacion)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> validar_requisitos;
+	consultar_inventario -. &nbsp;error&nbsp; .-> bloquear_error;
+	consultar_inventario -. &nbsp;ok&nbsp; .-> consultar_politicas;
+	consultar_politicas -. &nbsp;error&nbsp; .-> bloquear_error;
+	consultar_politicas -. &nbsp;ok&nbsp; .-> evaluar_normativa;
+	evaluar_normativa -. &nbsp;error&nbsp; .-> bloquear_error;
+	evaluar_normativa -. &nbsp;pendiente&nbsp; .-> pendiente_aprobacion;
+	evaluar_normativa -. &nbsp;rechazo&nbsp; .-> rechazar_normativa;
+	orquestar_intencion -. &nbsp;guardrail&nbsp; .-> bloquear_guardrail;
+	orquestar_intencion -. &nbsp;tecnica&nbsp; .-> consulta_tecnica;
+	orquestar_intencion -. &nbsp;alta&nbsp; .-> consultar_inventario;
+	orquestar_intencion -. &nbsp;fuera&nbsp; .-> fuera_de_alcance;
+	orquestar_intencion -. &nbsp;revision&nbsp; .-> revision_manual;
+	validar_requisitos -. &nbsp;bloquear&nbsp; .-> bloquear_requisitos;
+	validar_requisitos -. &nbsp;consultar&nbsp; .-> orquestar_intencion;
+	bloquear_error --> __end__;
+	bloquear_guardrail --> __end__;
+	bloquear_requisitos --> __end__;
+	consulta_tecnica --> __end__;
+	fuera_de_alcance --> __end__;
+	pendiente_aprobacion --> __end__;
+	rechazar_normativa --> __end__;
+	revision_manual --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,16 @@
+{
+  "fecha_utc": "2026-12-17T05:06:26.949468+00:00",
+  "estado": "INFERENCIA_EJECUTADA",
+  "modelo": "OpenVINO/Qwen3-0.6B-int4-ov",
+  "motor": "OpenVINO GenAI",
+  "version_genai": "2026.5.1.0",
+  "dispositivo": "CPU",
+  "entrada_sintetica": "Responde en español y en una frase: ¿Por qué se debe verificar el identificador de un dispositivo antes de registrar su alta administrativa? /no_think",
+  "respuesta": "<think>\n\n</think>\n\nSe debe verificar el identificador de un dispositivo antes de registrar su alta administrativa.",
+  "carga_segundos": 3.047,
+  "inferencia_segundos": 1.581,
+  "tokens_generados": 22,
+  "tokens_por_segundo": 22.29,
+  "rss_mib_al_final": 1279.71,
+  "calidad_respuesta": "Pendiente de revisión humana"
+}
